@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz App</title>
+    <meta name="description" content="A dynamic and interactive quiz website.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>Test Your Knowledge</h1>
+            <p>Ready to challenge yourself? Let's go!</p>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <span id="question-count">Question 1/5</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+            
+            <div class="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question-text">Question goes here</h2>
+            
+            <div id="options-container" class="options-grid">
+                <!-- Options will be injected here via JS -->
+            </div>
+
+            <button id="next-btn" class="btn secondary-btn hidden">Next Question <span class="arrow">→</span></button>
+        </div>
+
+        <!-- End Screen -->
+        <div id="end-screen" class="screen">
+            <h2>Quiz Completed!</h2>
+            <div class="score-circle">
+                <span id="final-score">0</span>
+                <span>out of 5</span>
+            </div>
+            <p id="score-message">Great job!</p>
+            <button id="restart-btn" class="btn primary-btn">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Background decorative elements -->
+    <div class="bg-shape circle-1"></div>
+    <div class="bg-shape circle-2"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
